@@ -51,9 +51,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -3727,17 +3727,17 @@ Qiskit 5 Qubits | 741 Quantum Pair Alignments
 loto7_4744_k103.csv
 VALIDACIJA | NLL 16.54774093
 TEST       | NLL 16.54867009
-NEXT       | 05 09 12 14 20 26 32
+NEXT       | 05 x 12 y 20 z 32
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.54787008
 TEST       | NLL 16.54906159
-NEXT       | 01 15 16 22 24 26 37
+NEXT       | 01 x 16 y 24 z 37
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.54738023
 TEST       | NLL 16.54843612
-NEXT       | 06 08 09 14 17 23 32
+NEXT       | 06 x 09 y 17 z 32
 
 ==================================================================
 """
